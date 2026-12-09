@@ -4,7 +4,7 @@
 
 **Software engineer building production-grade web platforms with React, Next.js, Node.js and PostgreSQL.**
 
-Open to remote work worldwide
+Available for remote projects and collaborations worldwide
 
 [Portfolio](https://jason-portfolio-murex.vercel.app/) · [LinkedIn](https://linkedin.com/in/jasontheugoh) · [Email](mailto:jasontheugoh@gmail.com)
 
@@ -12,7 +12,7 @@ Open to remote work worldwide
 
 ## About me
 
-I'm a contract engineer at Mona Technologies and a freelance full-stack developer. I like work where the details matter: secure sign-in, money handling, tests that actually catch regressions, and interfaces that feel fast and look considered.
+I turn ideas and messy business problems into websites and web apps that people enjoy using. Whatever the brief, I care about the same things: secure sign-in, careful handling of data, tests that catch regressions, and interfaces that feel fast and look considered. I build the whole thing, from the database to the last pixel of motion.
 
 ## Selected projects
 
@@ -38,4 +38,4 @@ I'm a contract engineer at Mona Technologies and a freelance full-stack develope
 
 ## Work with me
 
-I take on freelance and contract projects: web apps, dashboards, e-commerce and internal tools. The quickest way to reach me is by [email](mailto:jasontheugoh@gmail.com).
+I take on freelance projects and collaborations of all shapes and sizes, from a sharp marketing site to a full custom platform. The quickest way to reach me is by [email](mailto:jasontheugoh@gmail.com).
